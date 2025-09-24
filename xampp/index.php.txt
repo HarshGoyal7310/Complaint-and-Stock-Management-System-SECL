@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PHP Assignment - SHA256 Hash and ASCII Art</title>
+</head>
+<body>
+    <h1>PHP Assignment</h1>
+    <p>This page demonstrates basic PHP and HTML integration.</p>
+
+    <h2>SHA256 Hash of "Charles Severance"</h2>
+    <pre>
+<?php
+    echo "The SHA256 hash of \"Charles Severance\" is:\n\n";
+    echo hash('sha256', 'Charles Severance') . "\n";
+?>
+    </pre>
+
+    <h2>ASCII Art</h2>
+    <pre>
+***********
+**       **
+**
+**
+**
+**       **
+***********
+    </pre>
+</body>
+</html>
